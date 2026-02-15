@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Management Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Restaurant</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Orders</li>
+      <li>Customers</li>
+      <li>Reports</li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Top Bar -->
+    <header class="topbar">
+      <h1>Order Dashboard</h1>
+      <input type="text" placeholder="Search customer or order..." id="cd">
+    </header>
+
+    <!-- Cards -->
+    <section class="cards">
+      <div class="card">
+        <h3>Total Orders</h3>
+        <p id="totalOrders">120</p>
+      </div>
+      <div class="card">
+        <h3>Total Customers</h3>
+        <p id="totalCustomers">45</p>
+      </div>
+      <div class="card">
+        <h3>Revenue</h3>
+        <p id="revenue">$5,320</p>
+      </div>
+      <div class="card">
+        <h3>Pending Orders</h3>
+        <p id="pending">18</p>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section class="table-section">
+      <h2>Orders</h2>
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Loading users...</p>
+      </div>
+      <table>
+        
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Email</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Complet</th>
+            <th>Cancel</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <!-- JS -->
+        </tbody>
+      </table>
+    </section>
+    <div class="show-page">
+      <div class="box-pages">
+        <button id="prev">prev</button>
+        <div class="sbox"  id="box-pages"></div>
+        <button onclick="d()" id="next">Next</button>
+      </div>
+    </div>
+    
+    
+  </main>
+  
+
+</div>
+<script src="javascript.js"></script>
+</body>
+</html>
